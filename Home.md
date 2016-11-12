@@ -3,6 +3,6 @@ The purpose of creating this page is to consolidate the IT related knowledge whi
 # Useful information
 ## Tools
 1. xxx
-2. xxx 
+2. xxx
 ## Tips
 ### Android Studio
