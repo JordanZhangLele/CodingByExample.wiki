@@ -3,4 +3,3 @@ The purpose of creating this page is to consolidate the IT related knowledge whi
 # Useful information
 ## Tools
 ## Tips
-### Android Studio
